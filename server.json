@@ -1,0 +1,58 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/ui-design-audit-mcp",
+  "title": "UI Design Audit MCP (R7lab)",
+  "description": "Zero-dep offline UI/UX design audit, WCAG 2.1 contrast, token extractor & CRO MCP server.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/R7lab/ui-design-audit-mcp",
+  "repository": {
+    "url": "https://github.com/R7lab/ui-design-audit-mcp",
+    "source": "github",
+    "id": "1515513682"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/ui-design-audit-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "license": "MIT",
+      "runtimeDependencies": "none (pure Python stdlib >= 3.10)",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "categories": [
+        "ui-ux",
+        "design-system",
+        "accessibility",
+        "wcag",
+        "frontend",
+        "css",
+        "cro"
+      ],
+      "tools": [
+        "audit_ui_html_css: Full WCAG 2.1 AA/AAA contrast, typography scale, 4/8px spacing-grid, semantic HTML & CTA/CRO audit",
+        "check_wcag_contrast: Exact WCAG 2.1 relative luminance ratio, AA/AAA normal & large pass/fail, and accessible hex fix",
+        "extract_design_tokens: Extract colors, fonts, spacing, radii & shadows into :root CSS variables and Tailwind config JSON",
+        "audit_color_palette: Full foreground/background matrix contrast audit for design system palettes plus optional 50-950 brand ramp"
+      ],
+      "proCli": "https://www.agensi.io/skills/ui-ux-design-system-wcag-contrast-cro-audit-pro",
+      "hostedRemoteMcp": "https://r7ai.xyz/mcp"
+    }
+  }
+}

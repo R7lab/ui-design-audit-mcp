@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ui-design-audit-mcp"
+version = "1.0.0"
+description = "Zero-dependency offline UI/UX Design System, WCAG 2.1 Contrast, Token Extractor & CRO Audit MCP server (pure Python stdlib)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "R7lab" }]
+keywords = ["mcp", "ui-ux", "wcag", "accessibility", "a11y", "contrast", "design-system", "design-tokens", "tailwind", "cro", "css"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/R7lab/ui-design-audit-mcp"
+Repository = "https://github.com/R7lab/ui-design-audit-mcp"
+Issues = "https://github.com/R7lab/ui-design-audit-mcp/issues"
+"Pro CLI" = "https://www.agensi.io/skills/ui-ux-design-system-wcag-contrast-cro-audit-pro"
+"Hosted Remote MCP" = "https://r7ai.xyz/mcp"
+
+[project.scripts]
+ui-design-audit-mcp = "ui_design_audit_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["ui_design_audit_mcp*"]
